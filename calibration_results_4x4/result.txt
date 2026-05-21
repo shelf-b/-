@@ -1,0 +1,10 @@
+=== Eye-in-Hand 标定结果 (4x4棋盘格) ===
+
+Method: Tsai
+Error: 11.05 mm
+Frames: 48
+Chessboard: 4x4 (15.0mm square)
+Center pose: [ 0.25641632  0.65154862  0.29922867  3.1391639   0.02842553 -1.43576327]
+
+Position (mm): 95.37, 27.69, -19.44
+Rotation (deg): 2.98, 0.92, -91.88
